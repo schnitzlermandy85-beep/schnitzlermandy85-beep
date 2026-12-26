@@ -1,66 +1,131 @@
-<img src="./assets/header.svg" width="100%" alt="沐山雨薇 · 智能体开发、视觉推理与深度学习">
 
-<p align="center">
-  <a href="https://schnitzlermandy85-beep.github.io/">个人网站</a>　·　
-  <a href="#近期项目">近期项目</a>　·　
-  <a href="#实验笔记">实验笔记</a>　·　
-  <a href="#工具与课程实践">工具与课程实践</a>　·　
-  <a href="#学习记录">学习记录</a>
-</p>
+# 沐山雨薇
 
-你好，我是**沐山雨薇**，在南京大学学习智能科学与技术。
+**南京大学 · 智能科学与技术**
 
-我对世界模型和智能体感兴趣。做项目时，我常从一个具体问题开始，比如跑酷智能体能不能提前判断落点，或者一笔自动生成的会计分录能不能追溯到原始凭证。我会把实现、对照实验和失败案例一起记录下来。
+AI  · 深度学习 · 世界模型 · 软件开发 · agent开发
 
-## 近期项目
+BUILD WORLD IN CODING
 
-### [CentreEntry · 跑酷视觉智能体](https://github.com/schnitzlermandy85-beep/njurun-vision-agent)
+[个人网站 · 文章与 Plog](https://schnitzlermandy85-beep.github.io) · [关于我](#关于我) · [精选项目](#精选项目) · [实验与证据](#实验与证据) · [技术方向](#技术方向) · [学习记录](#学习记录)
 
-[![点击观看 CentreEntry 连续 10 秒的离线实测，右侧同步显示模型指令和对局数据](https://raw.githubusercontent.com/schnitzlermandy85-beep/njurun-vision-agent/main/docs/assets/demo.jpg)](https://github.com/schnitzlermandy85-beep/njurun-vision-agent/blob/main/docs/assets/demo.mp4)
+</div>
 
-在 NJU Run 中，智能体根据游戏画面和自己的动作历史决定何时变道、跳跃或下滑。我用双帧视觉网络识别物体，用 GRU 预测短期运动，再根据障碍物的到达时间和道具位置调整路线。
+---
 
-[10 秒实测视频](https://github.com/schnitzlermandy85-beep/njurun-vision-agent/blob/main/docs/assets/demo.mp4) · [技术路线](https://github.com/schnitzlermandy85-beep/njurun-vision-agent/blob/main/docs/architecture.md) · [运动预测实验](https://github.com/schnitzlermandy85-beep/njurun-vision-agent/blob/main/docs/motion.md)
+## 关于我
 
-### [FinRecon · 多单据会计核验](https://github.com/schnitzlermandy85-beep/finrecon-agent)
+你好，我是沐山雨薇，来自南京大学智能科学与技术专业。
 
-把发票、银行流水和其他凭证逐笔对齐，生成可追溯的分录并重建资产负债表。遇到证据冲突时，系统可以把单据转交人工复核。
+## 精选项目
 
-在 213 个 FinBalance 合成测试包上，同一款 Qwen3-14B BF16 模型的均分从直接作答的 **22.02** 提升到接入 FinRecon 后的 **84.17**（满分 100）。69 个冲突包中仍有 1 个被误放。
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>01 · Course-Grounded Tutor</h3>
+<p><strong>先诊断知识缺口，再推进下一步学习。</strong></p>
+<p>面向大学 STEM 与 AI/CS 的导师 Skill，结合课程资料、小步教学、理解检查和可复制的学习状态卡组织自学。</p>
+<p><code>Agent Skill</code> <code>Python</code> <code>Education</code></p>
+<p><a href="https://github.com/schnitzlermandy85-beep/course-grounded-tutor">查看项目 →</a> · <a href="https://github.com/schnitzlermandy85-beep/course-grounded-tutor/tree/main/examples">教学示例</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>02 · Finance Desk</h3>
+<p><strong>从数据查询到本地模拟实验的桌面工作台。</strong></p>
+<p>整合行情、财报与图表，提供人工账户、均线策略回测与历史练习；通过 Electron 主进程管理凭据与接口调用。</p>
+<p><code>Electron</code> <code>JavaScript</code> <code>Data Visualization</code></p>
+<p><a href="https://github.com/schnitzlermandy85-beep/finance-desk">查看项目 →</a> · <a href="https://github.com/schnitzlermandy85-beep/finance-desk/blob/main/docs/ARCHITECTURE.md">架构设计</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>03 · Neural-Guided Visual Reasoning</h3>
+<p><strong>用神经网络引导搜索，用程序执行验证答案。</strong></p>
+<p>CNN 预测下一步 DSL 操作，Beam Search 组合候选程序，解释器做精确验证。包含多 seed 评估、消融与 ARC 迁移分析。</p>
+<p><code>PyTorch</code> <code>Program Synthesis</code> <code>Beam Search</code></p>
+<p><a href="https://github.com/schnitzlermandy85-beep/Neural-Guided-Compositional-Program-Synthesis-for-Abstract-Visual-Reasoning">查看项目 →</a> · <a href="https://github.com/schnitzlermandy85-beep/Neural-Guided-Compositional-Program-Synthesis-for-Abstract-Visual-Reasoning/blob/main/PAPER_DRAFT_EN.md">研究草稿</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>04 · CIFAR Optimizer Lab</h3>
+<p><strong>从参数更新出发理解优化器的差异。</strong></p>
+<p>在 CIFAR-10 / CIFAR-100 上对比手写 SGD、AdamW 与 Muon-AdamW，记录训练曲线、跨 seed 统计、时间与显存。</p>
+<p><code>PyTorch</code> <code>Optimization</code> <code>CIFAR</code></p>
+<p><a href="https://github.com/schnitzlermandy85-beep/CNN-of-Matrix-Optimization-Algorithm">查看项目 →</a> · <a href="https://github.com/schnitzlermandy85-beep/CNN-of-Matrix-Optimization-Algorithm/blob/main/cifar_muon_compare.py">核心实现</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>05 · CentreEntry</h3>
+<p><strong>从游戏画面预测运动，规划跑酷路线。</strong></p>
+<p>结合双帧视觉检测与 GRU 时序记忆，估计障碍物距离和角色落点，在避障与拾取道具之间选择路线。</p>
+<p><code>PyTorch</code> <code>Computer Vision</code> <code>CUDA</code></p>
+<p><a href="https://github.com/schnitzlermandy85-beep/njurun-vision-agent">查看项目 →</a> · <a href="https://github.com/schnitzlermandy85-beep/njurun-vision-agent/blob/main/docs/assets/demo.mp4">10 秒演示</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>06 · FinRecon Agent</h3>
+<p><strong>从原始凭证追溯每一笔会计分录。</strong></p>
+<p>逐笔核对发票、银行流水等单据，生成会计分录并重建资产负债表，遇到证据冲突时转交人工复核。</p>
+<p><code>Python</code> <code>AI Agent</code> <code>OCR</code></p>
+<p><a href="https://github.com/schnitzlermandy85-beep/finrecon-agent">查看项目 →</a> · <a href="https://github.com/schnitzlermandy85-beep/finrecon-agent#对账示例">对账示例</a></p>
+</td>
+</tr>
+</table>
 
-[对账示例](https://github.com/schnitzlermandy85-beep/finrecon-agent#对账示例) · [系统设计](https://github.com/schnitzlermandy85-beep/finrecon-agent/blob/main/docs/finrecon_agent_plan.md) · [评测与错误分析](https://github.com/schnitzlermandy85-beep/finrecon-agent#会计核验评测)
+## 实验与证据
 
-### [Course-Grounded Tutor · 课程导师](https://github.com/schnitzlermandy85-beep/course-grounded-tutor)
+在神经引导视觉推理项目中，我关注搜索效率与解题能力之间的取舍。仓库中的合成任务五 seed 结果为：
 
-面向大学 STEM 和计算机课程的自学工具。导师先用问题定位知识缺口，再结合课程材料讲解，用小练习检查理解。学习状态卡可以带到下一次对话，接着上次卡住的地方继续学。
+| 方法 | 平均解题率 | 平均扩展节点 |
+| :--- | ---: | ---: |
+| Greedy generation | 26.96% | 2.36 |
+| **Neural Beam Search** | **69.04%** | **6.74** |
+| Exhaustive Search | 100.00% | 52.34 |
 
-[教学示例](https://github.com/schnitzlermandy85-beep/course-grounded-tutor/tree/main/examples)
+Neural Beam 的平均扩展节点较穷举减少约 **87.1%**，同时解题率低于穷举。以上结果限定于当前合成任务、DSL 与搜索设置，不代表通用 ARC 解题能力。
 
-## 实验笔记
+[查看原始汇总 CSV](https://github.com/schnitzlermandy85-beep/Neural-Guided-Compositional-Program-Synthesis-for-Abstract-Visual-Reasoning/blob/main/runs/v2_aggregate/method_comparison_aggregate.csv) · [查看实验设计与局限](https://github.com/schnitzlermandy85-beep/Neural-Guided-Compositional-Program-Synthesis-for-Abstract-Visual-Reasoning#5-正式实验结果)
 
-**动作预测更准，就能跑得更远吗？** 在 CentreEntry 的留出回放上，微调把非空动作 F1 从 59.1% 提高到 65.6%。让智能体自己跑完三组配对对局后，平均里程却从 41,040 米降到 30,960 米。样本还很少，这次结果提醒我把模仿精度和实际表现分开看。[查看逐局数据](https://github.com/schnitzlermandy85-beep/njurun-vision-agent/blob/main/docs/experiments.md)
+## 技术方向
 
-**视觉推理要搜索多少步？** 在[神经引导的程序合成实验](https://github.com/schnitzlermandy85-beep/Neural-Guided-Compositional-Program-Synthesis-for-Abstract-Visual-Reasoning)中，CNN 为下一步操作打分，解释器执行候选程序并核对答案。以下是 5 个随机种子的平均结果，每组包含 250 道合成题。
+| 方向 | 项目中使用的技术与方法 |
+| :--- | :--- |
+| 深度学习与实验 | Python · PyTorch · NumPy · Matplotlib · 多 seed 评估 |
+| 神经符号推理 | CNN · DSL · Beam Search · 精确执行验证 |
+| 应用工程 | JavaScript · Electron · Node.js · API 集成 |
+| AI 学习工具 | Agent Skills · 课程资料提取 · 诊断式教学 · 状态卡 |
+| 文档与表达 | Markdown · 技术笔记 · 架构图 · 实验报告 |
 
-| 搜索方法 | 解题率 | 每题平均扩展节点数 |
-| --- | ---: | ---: |
-| 贪心生成 | 26.96% | 2.36 |
-| 神经引导束搜索 | 69.04% | 6.74 |
-| 穷举搜索 | 100.00% | 52.34 |
+## 3D Contribution Calendar
 
-束搜索比穷举少扩展约 87.1% 的节点，同时漏掉了部分解。结果限于当前合成任务和程序语言。[原始 CSV](https://github.com/schnitzlermandy85-beep/Neural-Guided-Compositional-Program-Synthesis-for-Abstract-Visual-Reasoning/blob/main/runs/v2_aggregate/method_comparison_aggregate.csv)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <img src="./profile-3d-contrib/profile-green.svg" alt="沐山雨薇的 3D GitHub 贡献日历" width="100%" />
+</picture>
 
-## 工具与课程实践
-
-| 项目 | 做了什么 |
-| --- | --- |
-| [Finance Desk](https://github.com/schnitzlermandy85-beep/finance-desk) | 用 Electron 整合行情、财报、模拟账户和均线策略回测。[架构设计](https://github.com/schnitzlermandy85-beep/finance-desk/blob/main/docs/ARCHITECTURE.md) |
-| [ChatArchiveTool](https://github.com/schnitzlermandy85-beep/ChatArchiveTool) | 在 Windows 上整理 QQ 和微信聊天归档，生成中文 HTML 报告。[数据与隐私](https://github.com/schnitzlermandy85-beep/ChatArchiveTool#数据与隐私) |
-| [CIFAR Optimizer Lab](https://github.com/schnitzlermandy85-beep/CNN-of-Matrix-Optimization-Algorithm) | 在 CIFAR-10 和 CIFAR-100 上比较手写 SGD、AdamW 与 Muon-AdamW 的收敛曲线、耗时和显存占用。 |
-| [Mario DQN](https://github.com/schnitzlermandy85-beep/Super-Mario-Reinforcement-Learning) | 从像素预处理到经验回放和价值网络训练，用检查点回放观察策略变化。 |
+<sub>使用 [github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) 原版渲染，自动适配深浅背景。数据快照：2026-09-14。</sub>
 
 ## 学习记录
 
-[CS231n 中文笔记](https://github.com/schnitzlermandy85-beep/cs231n-notes)　/　[Attention 与 Transformer](https://github.com/schnitzlermandy85-beep/cs231n-notes/blob/main/Attention%20与%20Transformer.md)　/　[NumPy 代码实践](https://github.com/schnitzlermandy85-beep/cs231n-notes/blob/main/必会代码部分.md)
+### [CS231n 中文学习笔记](https://github.com/schnitzlermandy85-beep/cs231n-notes)
 
-我也在[沐山雨薇的小院](https://schnitzlermandy85-beep.github.io/)写文章、发 Plog，记录学习之外的日常。欢迎在对应项目的 Issues 里交流复现实验和改进建议。
+从图像分类、反向传播与优化，走到 CNN、RNN、Attention 和 Transformer；配合 NumPy 两层神经网络实践，将理论串成可回看的学习路线。
+
+[笔记目录](https://github.com/schnitzlermandy85-beep/cs231n-notes#笔记目录) · [Attention 与 Transformer](https://github.com/schnitzlermandy85-beep/cs231n-notes/blob/main/Attention%20与%20Transformer.md) · [NumPy 代码实践](https://github.com/schnitzlermandy85-beep/cs231n-notes/blob/main/必会代码部分.md)
+
+<details>
+<summary>其他课程实践</summary>
+
+[提示词工程课程作业](https://github.com/schnitzlermandy85-beep/Introduction-to-Artificial-Intelligence-Prompt-Engineering)：目前为项目说明，具体案例与实验报告待补充。
+
+</details>
+
+---
+
+<div align="center">
+
+**Learn with curiosity. Build with evidence.**
+
+欢迎通过对应项目的 Issues 交流使用反馈、实现细节与改进建议。
+
+[邮件联系](mailto:schnitzlermandy85@gmail.com) · [浏览公开仓库](https://github.com/schnitzlermandy85-beep?tab=repositories&type=public)
+
+</div>
