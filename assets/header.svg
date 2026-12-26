@@ -1,26 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Wang Hao — AI, experiments and applications</title>
-  <desc id="desc">A midnight blue banner with an abstract connected graph, introducing Wang Hao's project collection.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="274" viewBox="0 0 1280 274" role="img" aria-labelledby="title desc">
+  <title id="title">沐山雨薇</title>
+  <desc id="desc">深蓝山峦与晨光，右侧山脊上的连线标记出一条探索路线。</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#172d4b"/></linearGradient>
-    <linearGradient id="line"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".07"/></pattern>
+    <linearGradient id="sky" x2="1" y2=".24">
+      <stop stop-color="#0a1c34"/><stop offset=".47" stop-color="#12344e"/><stop offset=".8" stop-color="#377886"/><stop offset="1" stop-color="#83b3ad"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffdc99" stop-opacity=".65"/><stop offset="1" stop-color="#f6dfad" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1280" height="274" rx="18"/></clipPath>
+    <pattern id="stars" width="91" height="67" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="38" r="1.1" fill="#d9fffa"/><circle cx="60" cy="20" r=".8" fill="#cfedf1"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="20" fill="url(#grid)"/>
-  <path d="M0 338H1200" stroke="url(#line)" stroke-width="4"/>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="58" y="65" font-size="13" font-weight="600" letter-spacing="4" fill="#67e8f9">LEARN / EXPERIMENT / BUILD</text>
-    <text x="54" y="155" font-size="76" font-weight="700" letter-spacing="-3" fill="#f8fafc">Wang Hao<tspan fill="#67e8f9">.</tspan></text>
-    <text x="58" y="204" font-size="23" fill="#cbd5e1">Exploring intelligence. Building useful things.</text>
-    <rect x="58" y="246" width="142" height="34" rx="17" fill="#183e52"/><text x="129" y="268" text-anchor="middle" font-size="12" fill="#a5f3fc">AI APPLICATIONS</text>
-    <rect x="212" y="246" width="154" height="34" rx="17" fill="#273650"/><text x="289" y="268" text-anchor="middle" font-size="12" fill="#c7d2fe">DEEP LEARNING</text>
-    <rect x="378" y="246" width="142" height="34" rx="17" fill="#273650"/><text x="449" y="268" text-anchor="middle" font-size="12" fill="#c7d2fe">LEARNING TOOLS</text>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="274" fill="url(#sky)"/>
+    <rect x="580" width="700" height="210" fill="url(#stars)" opacity=".38"/>
+    <circle cx="1054" cy="119" r="227" fill="url(#glow)"/>
+    <circle cx="1054" cy="119" r="62" fill="#ffdfaa"/>
+    <path d="M460 274L700 161 765 183 858 117 883 126 934 96 1025 145 1092 128 1154 148 1280 88V274Z" fill="#43818b"/>
+    <path d="M465 274L742 190 786 199 865 153 912 170 954 151 1004 180 1088 146 1130 160 1242 97 1280 107V274Z" fill="#285b71"/>
+    <path d="M0 248Q252 225 465 259L608 208 679 204 786 127 819 149 846 142 972 219 1030 202 1106 172 1145 179 1246 135 1280 140V274H0Z" fill="#163d56"/>
+    <path d="M0 265L467 257 656 234 722 215 781 224 832 205 910 232 1020 246 1109 215 1149 218 1280 163V274H0Z" fill="#0c243d"/>
+    <g stroke="#92e6d8" stroke-width="2" fill="#0f3448">
+      <path d="M572 213L682 160 747 177 831 92 909 107 979 48" fill="none"/>
+      <circle cx="572" cy="213" r="4"/><circle cx="682" cy="160" r="5"/><circle cx="747" cy="177" r="5"/>
+      <circle cx="831" cy="92" r="6"/><circle cx="909" cy="107" r="4"/><circle cx="979" cy="48" r="6" fill="#92e6d8"/>
+    </g>
+    <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+      <text x="62" y="68" font-size="18" font-weight="600" letter-spacing="4" fill="#9fe6db">AI PROJECTS &amp; RESEARCH NOTES</text>
+      <text x="56" y="155" font-size="74" font-weight="700" letter-spacing="6" fill="#f6fcfc">沐山雨薇</text>
+      <text x="60" y="211" font-size="25" fill="#e0f0f4">智能体开发　 /　 视觉推理　 /　 深度学习</text>
+    </g>
   </g>
-  <g fill="none" stroke="#7dd3fc">
-    <circle cx="991" cy="167" r="115" stroke-opacity=".13"/><circle cx="991" cy="167" r="84" stroke-opacity=".18"/>
-    <path d="M885 223L940 97L1088 139L1028 263L885 223L1088 139M940 97L1028 263" stroke-opacity=".5" stroke-width="1.5"/>
-  </g>
-  <g fill="#0e2036" stroke="url(#line)" stroke-width="2"><circle cx="885" cy="223" r="12"/><circle cx="940" cy="97" r="12"/><circle cx="1088" cy="139" r="12"/><circle cx="1028" cy="263" r="12"/></g>
-  <circle cx="991" cy="167" r="8" fill="#67e8f9"/>
 </svg>
